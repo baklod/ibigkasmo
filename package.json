@@ -1,0 +1,26 @@
+{
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build"
+    },
+    "devDependencies": {
+        "@vitejs/plugin-vue": "^5.0.0",
+        "axios": "^1.7.4",
+        "laravel-vite-plugin": "^1.0",
+        "vite": "^6.0"
+    },
+    "dependencies": {
+        "@inertiajs/vue3": "^1.0.0",
+        "chart.js": "^4.5.1",
+        "leaflet": "^1.9.4",
+        "leaflet.heat": "^0.2.0",
+        "mapbox-gl": "^3.20.0",
+        "sonner": "^2.0.7",
+        "vue": "^3.4.0",
+        "vue-chartjs": "^5.3.3",
+        "vue-toastification": "^2.0.0-rc.5",
+        "ziggy-js": "^2.6.2"
+    }
+}
